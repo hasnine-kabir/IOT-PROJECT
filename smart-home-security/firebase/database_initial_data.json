@@ -1,0 +1,90 @@
+{
+  "status": {
+    "presence": "HOME",
+    "lastMovement": "NONE",
+    "lastMovementAt": 0,
+    "online": false,
+    "lastSeen": 0,
+    "wifiRssi": 0,
+    "ssid": "",
+    "ip": "",
+    "uptimeSec": 0
+  },
+  "doors": {
+    "main_door": {
+      "label": "Main Door",
+      "closed": true,
+      "state": "CLOSED"
+    },
+    "window_1": {
+      "label": "Window 1",
+      "closed": true,
+      "state": "CLOSED"
+    },
+    "window_2": {
+      "label": "Window 2",
+      "closed": true,
+      "state": "CLOSED"
+    }
+  },
+  "sensors": {
+    "flame": {
+      "detected": false
+    },
+    "gas": {
+      "raw": 0,
+      "percent": 0,
+      "alert": false,
+      "threshold": 1800,
+      "warmingUp": true,
+      "baseline": 0
+    },
+    "climate": {
+      "temperature": 0,
+      "humidity": 0,
+      "valid": false
+    }
+  },
+  "security_check": {
+    "done": false,
+    "secure": false,
+    "openCount": 0,
+    "openDoors": "",
+    "presenceAtCheck": "HOME",
+    "checkedAt": 0
+  },
+  "emergency": {
+    "active": false,
+    "reason": "NONE",
+    "fire": false,
+    "gas": false,
+    "changedAt": 0
+  },
+  "relay": {
+    "on": false,
+    "state": "OFF",
+    "mode": "AUTO"
+  },
+  "control": {
+    "runSecurityCheck": false,
+    "resetEmergency": false,
+    "setPresence": "NONE",
+    "relay": "AUTO",
+    "resetPeople": false
+  },
+  "alerts": {
+    "_example": {
+      "severity": "info",
+      "type": "BOOT",
+      "message": "Database initialised",
+      "presence": "HOME",
+      "ts": 0
+    }
+  },
+  "people": {
+    "entered": 0,
+    "exited": 0,
+    "inside": 0,
+    "updatedAt": 0
+  }
+}
